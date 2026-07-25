@@ -55,7 +55,7 @@ A neutral burner and an external solver/router network sit between the pool and 
 | Finality | Base L2 finality (~2s block time). Proofs verify on-chain in the same block. |
 | Outputs per tx | Maximum of two (recipient + change). |
 | Cross-chain settle | Bridge/swap settlement takes ~1-6 min; poll intent status until confirmed. |
-| Token support | Each supported token has its own pool per chain. Live: ETH + USDC on Base, ETH + USDG on Robinhood Chain, ETH + USDC on Arbitrum. |
+| Token support | Each supported token has its own pool per chain. Live: ETH + USDC on Base, ETH + USDG on Robinhood Chain, ETH + USDC on Arbitrum, BNB + USDC + USDT on BSC. |
 
 ## Selective Disclosure
 
