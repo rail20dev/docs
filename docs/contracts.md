@@ -1,6 +1,6 @@
 # Smart Contracts
 
-Deployed on **Base** (chain ID 8453), **Robinhood Chain** (chain ID 4663, an Arbitrum Orbit L2), and **Arbitrum** (chain ID 42161). Each shielded pool is its own contract per token per chain.
+Deployed on **Base** (chain ID 8453), **Robinhood Chain** (chain ID 4663, an Arbitrum Orbit L2), **Arbitrum** (chain ID 42161), and **BNB Smart Chain** (chain ID 56). Each shielded pool is its own contract per token per chain.
 
 ## Addresses
 
@@ -26,6 +26,16 @@ Deployed on **Base** (chain ID 8453), **Robinhood Chain** (chain ID 4663, an Arb
 | USDC Pool | [`0x04F8d8E4C3f23fE2BfB80c6C46b7d7dfE6f853F0`](https://arbiscan.io/address/0x04F8d8E4C3f23fE2BfB80c6C46b7d7dfE6f853F0) | Shielded pool for native USDC ([`0xaf88…5831`](https://arbiscan.io/address/0xaf88d065e77c8cC2239327C5EDb3A432268e5831), 6 decimals) |
 
 The Arbitrum pool addresses match the Robinhood Chain pool addresses because both chains were deployed from the same deployer at the same nonce, so `CREATE` produces the same address. They are independent contracts on separate chains with separate state.
+
+### BNB Smart Chain (chain 56)
+
+| Contract | Address | Purpose |
+|---|---|---|
+| BNB Pool | [`0xBf6a26CEF8f6251B46Cc09D03A0f12Df5972d163`](https://bscscan.com/address/0xBf6a26CEF8f6251B46Cc09D03A0f12Df5972d163) | Shielded pool for native BNB |
+| USDC Pool | [`0x04F8d8E4C3f23fE2BfB80c6C46b7d7dfE6f853F0`](https://bscscan.com/address/0x04F8d8E4C3f23fE2BfB80c6C46b7d7dfE6f853F0) | Shielded pool for Binance-Peg USDC ([`0x8AC7…580d`](https://bscscan.com/address/0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d), 18 decimals) |
+| USDT Pool | [`0x8d484006882fDe2604968D5BE24D092DbAE2C04b`](https://bscscan.com/address/0x8d484006882fDe2604968D5BE24D092DbAE2C04b) | Shielded pool for Binance-Peg USDT ([`0x55d3…7955`](https://bscscan.com/address/0x55d398326f99059fF775485246999027B3197955), 18 decimals) |
+
+BSC's BNB and USDC pool proxies share the Robinhood/Arbitrum addresses (same deployer + nonce, deterministic `CREATE`); the USDT pool is unique to BSC. Binance-Peg USDC and USDT are both **18 decimals** (unlike 6-decimal USDC elsewhere). Same-chain swaps route via PancakeSwap V3 (router `0x13f4EA83D0bd40E75C8222255bc855a974568Dd4`).
 
 ### Shared
 
@@ -85,10 +95,11 @@ Each supported token has its own pool per chain. Currently live:
 - **Base:** ETH (native), USDC
 - **Robinhood Chain:** ETH (native), USDG (Global Dollar)
 - **Arbitrum:** ETH (native), USDC (native Circle)
+- **BNB Smart Chain:** BNB (native), USDC + USDT (Binance-Peg, 18 decimals)
 
 ## Relayer & Fees
 
-Withdrawals and shielded transactions are broadcast by a **relayer** so users pay no gas and their own wallet never appears as the transaction sender. The fee is a flat component plus **0.35%** of the amount, paid to the fee recipient. Flat fee per pool: `0.00025 ETH` (Base ETH), `1 USDC` (Base USDC), `0.00002 ETH` (Robinhood ETH), `0.5 USDG` (Robinhood USDG), `0.00025 ETH` (Arbitrum ETH), `1 USDC` (Arbitrum USDC). Deposits (shielding) pay no protocol fee.
+Withdrawals and shielded transactions are broadcast by a **relayer** so users pay no gas and their own wallet never appears as the transaction sender. The fee is a flat component plus **0.35%** of the amount, paid to the fee recipient. Flat fee per pool: `0.00025 ETH` (Base ETH), `1 USDC` (Base USDC), `0.00002 ETH` (Robinhood ETH), `0.5 USDG` (Robinhood USDG), `0.00002 ETH` (Arbitrum ETH), `0.5 USDC` (Arbitrum USDC), `0.001 BNB` (BSC BNB), `0.5 USDC` (BSC USDC), `0.5 USDT` (BSC USDT). Deposits (shielding) pay no protocol fee.
 
 ## Verifying Contracts
 
