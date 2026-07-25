@@ -1,12 +1,12 @@
 # RAIL20
 
-**Zero-knowledge private payments on Base, Robinhood Chain, and Arbitrum.**
+**Zero-knowledge private payments on Base, Robinhood Chain, Arbitrum, and BNB Smart Chain.**
 
 RAIL20 is a zero-knowledge privacy layer for tokens on Base (chain 8453), Robinhood Chain (chain 4663, an Arbitrum Orbit L2), and Arbitrum (chain 42161). Users shield tokens into a per-token anonymity pool, transact privately using Groth16 zero-knowledge proofs, and unshield back to a public address whenever they want.
 
 RAIL20 pools are ERC-20-compatible, so adding a new pool - a different token, or the same design on a new EVM chain - is a configuration change (token address, decimals, symbol) with no contract, proof, or relayer changes. Live today: native ETH + USDC on Base, native ETH + USDG (Global Dollar) on Robinhood Chain, native ETH + USDC on Arbitrum.
 
-- **Live on Base, Robinhood Chain, and Arbitrum.** Contracts deployed and operational on all three.
+- **Live on Base, Robinhood Chain, Arbitrum, and BNB Smart Chain.** Contracts deployed and operational on all three.
 - **Privacy by default, transparency on demand.** Users keep selective-disclosure keys and can prove non-association with sanctioned addresses.
 - **Built on audited primitives.** Groth16 / BN254 / Poseidon - all standard, no novel cryptography.
 - **Staking and governance.** Stake $RAIL20 to earn a share of protocol fees (paid in ETH) and vote on protocol changes.
