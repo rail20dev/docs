@@ -2,7 +2,7 @@
 
 ## What is RAIL20?
 
-A zero-knowledge privacy layer for tokens on Base, Robinhood Chain, and Arbitrum. Shield tokens into a private pool, transact without exposing balances or counterparties, and unshield to any public address.
+A zero-knowledge privacy layer for tokens on Base, Robinhood Chain, Arbitrum, and BNB Smart Chain. Shield tokens into a private pool, transact without exposing balances or counterparties, and unshield to any public address.
 
 ## How is privacy achieved?
 
@@ -40,7 +40,7 @@ See [integration.md](integration.md), or reach out via [@rail20](https://x.com/r
 
 ## Where are the contracts?
 
-Deployed on Base, Robinhood Chain, and Arbitrum. See [contracts.md](contracts.md) for all addresses and explorer links.
+Deployed on Base, Robinhood Chain, Arbitrum, and BNB Smart Chain. See [contracts.md](contracts.md) for all addresses and explorer links.
 
 ## Can I stake $RAIL20?
 
