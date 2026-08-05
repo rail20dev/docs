@@ -99,7 +99,7 @@ Each supported token has its own pool per chain. Currently live:
 
 ## Relayer & Fees
 
-Withdrawals and shielded transactions are broadcast by a **relayer** so users pay no gas and their own wallet never appears as the transaction sender. The fee is a flat component plus **0.35%** of the amount, paid to the fee recipient. Flat fee per pool: `0.00025 ETH` (Base ETH), `1 USDC` (Base USDC), `0.00002 ETH` (Robinhood ETH), `0.5 USDG` (Robinhood USDG), `0.00002 ETH` (Arbitrum ETH), `0.5 USDC` (Arbitrum USDC), `0.001 BNB` (BSC BNB), `0.5 USDC` (BSC USDC), `0.5 USDT` (BSC USDT). Deposits (shielding) pay no protocol fee.
+Withdrawals and shielded transactions are broadcast by a **relayer** so users pay no gas and their own wallet never appears as the transaction sender. The fee is a flat component plus **0.35%** of the amount, paid to the fee recipient. Flat fee per pool: `0.00015 ETH` (Base ETH), `1 USDC` (Base USDC), `0.00015 ETH` (Robinhood ETH), `0.5 USDG` (Robinhood USDG), `0.00015 ETH` (Arbitrum ETH), `0.5 USDC` (Arbitrum USDC), `0.001 BNB` (BSC BNB), `0.5 USDC` (BSC USDC), `0.5 USDT` (BSC USDT). Deposits (shielding) pay no protocol fee.
 
 ## Verifying Contracts
 
